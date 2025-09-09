@@ -1,0 +1,82 @@
+Defina o que são dispositivos de entrada e dê dois exemplos.
+R: Teclado/mouse
+
+São peças usadas para digitar e navegar no computador.
+
+Explique o que são dispositivos de saída e cite dois exemplos. 
+Dispositivos de saida para receber e exibir dados processados
+São dados que permitem que o computador comunique informacoes para fora do sistema.R
+R:                         Monitor/Impressora
+
+
+
+Por que o monitor é classificado como um dispositivo de saída?
+Um monitor é classificado como um dispositivode saída pq ele exibe informacões do 
+be informações do computador para o usuário.Qdo vc pensa em um dispositivo de entrada, como um teclado ou um mouse, ele envia dados para o computador.
+
+
+
+
+O que diferencia um teclado de uma caixa de som no contexto de dispositivos de entrada e saída?
+O teclado ,e um dispositivo de entrada e Caixa de Son um dispositivo de Saida.
+
+
+
+
+Cite um exemplo de dispositivo que funciona como entrada e saída ao mesmo tempo e explique sua funcionalidade.
+Pendrive - Por que nos podemos gravar dados nele e ler tambem o que esta gravado. 
+
+
+
+Por que o monitor é classificado como um dispositivo de saída?
+Por que ele mostra dados visuais ao usuário.
+
+
+
+
+Explique por que o pendrive pode ser considerado um dispositivo de entrada e saída.
+Por que nos podemos gravar dados nele e ler tambem o que esta gravado.
+
+
+
+Quais são os principais problemas que podem ocorrer com dispositivos de entrada e saída e como resolvê-los?
+
+Os dispositivos de entrada e saida (E/S) podem apresentar
+diversos problemas, que são causados por fatores como
+hardware e software:
+problemas como: Cabos ou conectores soltos ou danificados.
+Drivers desatualizados ou corrompidos: dispopsitivos não são reconhecidos ou 
+apresentam mau funcionamento.
+Configurações de Softwere: configurações incorretas ou
+ausente.
+
+
+
+
+
+
+
+
+
+
+
+
+O que diferencia um teclado de uma caixa de som no contexto de dispositivos de entrada e saída?
+
+
+
+
+
+Cite um exemplo de dispositivo que funciona como entrada e saída ao mesmo tempo e explique sua funcionalidade.
+
+Qual é a função de um scanner em relação ao computador?
+
+
+
+
+Explique por que o pendrive pode ser considerado um dispositivo de entrada e saída.
+
+
+
+
+Quais são os principais problemas que podem ocorrer com dispositivos de entrada e saída e como resolvê-los?

@@ -1,0 +1,96 @@
+Resumo sobre navegadores:
+
+Nao sei abranger a respeito do assunto.
+Pois não sou conhecedora de que navegador seria
+melhor, atualmente tenho usado em aula o
+Google Chrome, tenho bastente dificuldade de 
+aprendizagem, mas dentro do contesto lido, pude
+observar o seguinte:
+
+Google Chrome:
+Desenvolve Rapidez e integração com contas Google.
+Google Chrome Pros:
+Rápido e compstível com a maioria dos sites.
+Grandes extensões na Chrome Web Store.
+
+Mozilla Firefox:
+Foco na privacidade (bloqueia rastreadores 
+automaticamente).
+Consumo dememória mais equilibrado do que o
+Chrome.
+Personalizável com extenssões e temas.
+
+
+Maicrosoft Edge:
+Baseando no Chrimium (mesma tecnologia do Chrome,
+mais otimizado).
+Menor consumo de RAM do que o Chrome.
+Modo de leitura e integração com o Windows.
+
+
+Safari (Exclusivo para Mac/iPhone):
+Rapido e otimizado para dispositivos Apple.
+Excelente para economia de bateria em MacBooks.
+
+
+Opera
+Foco na privacidade (bloqueia rasteadores automaticamente)
+Consumo e memória mais equilibrado do do que 
+Chrome.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

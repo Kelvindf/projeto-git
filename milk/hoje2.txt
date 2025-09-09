@@ -1,0 +1,22 @@
+
+
+"O teclado é cheio possibilidades. Comece com os números:
+123456789. Acrescente os sinais: @ # $ % ^ & * (). Não esqueça
+os sinais básicos: , . : : . Coloque também o apóstrofo ('),
+as aspas (") e o assento grave (`).
+Digite traços (-_), barras (/), E SINAIS  DE IGUAL (= +).
+uSE COLCCHETES[ ] E CHAVES {}. fINALISE COM INTERROGAÇÃO(?)
+E EXCLAMAÇÃO(!).
+"pARABENS POR COMPLETAR O DESAFIO"
+
+
+
+"Aprender a digitar ne essencial! Vamos praticar com números
+(1,2,3...) e símboloes especiais (!,@,#.$,%^). Para as barras, use estas:
+/\|.
+Os colchetes[] e as chaves {} também são importantes. Por fim, pratique as as
+aspas sim,ples e duplas:' e ". Agora finalize com o til (~)
+e o ponto de esclamacão (!) para encerrar . Digite  tudo com atenção
+e precisão!"
+
+	

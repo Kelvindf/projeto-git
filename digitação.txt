@@ -1,0 +1,2 @@
+
+" o teclad é cheio de possibilidade. comece com os números:12345689. A crescente oa sinais: @ # % ^ & *(). Não esqueça os sinais básico: , . ; : . Colouqe também o apóstrofo ('), as aspas (") e o acento grave (`). Digite traços (-_), barras(/), e sinais de3 igual (=). Use colchetes [] e chaves{}. Finalise com interrogação (?) e exclamação (!). Prabéns por completar o desafio!"s  

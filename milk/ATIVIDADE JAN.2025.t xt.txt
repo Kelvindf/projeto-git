@@ -1,0 +1,12 @@
+
+
+você já testou digitar todos os Símbolos do teclado
+ado?  Aqui estão o desafio do teclas: 1,2,3...
+até o 0. Não se eesqueça dos sinais: ! @ #$ % ¨& *
+( ). para continuar, expermente também os traços 
+e barras:.-_+/|. AGORA INCLUA OS PONTOS E VIRGULAS:
+.,;:. QUER MAIS?
+ADICIONE AS ASPAS E APOSTROFOS:'"´. NÃO DEIXE DE USAR OS COLCHETES E CHAVES: []
+().
+FINALIZE COM A INTERROGÂO (?) EO TIL (~).
+PRONTO, VOCÊ TESTOU QUASE TUDO! :)"	

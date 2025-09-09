@@ -1,0 +1,9 @@
+computador:
+Monitor, Gabinete,
+teclado, mous, etc...
+
+Objeto de grande utilidade atualemnte. 
+seu desenvolvimento vem evoluindo ao longo dos anos, e tornou-se uma peça indispensável no dia-dia,
+pois hoje ele é usado em várias modalidades; nas Indústrias, Hospitais, Escolas e em grandes centros de informacões.
+Podemos dizer que esta máquina faz paz parte das nossas vidas, nos fazendo dependente a cada dia do seu uso.
+
